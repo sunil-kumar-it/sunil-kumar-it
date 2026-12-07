@@ -1,6 +1,6 @@
 ### Hi, I'm Sunil 👋
 
-**Network Engineer · AI Automation.** 6+ years in ISP network support on FWA and FTTH networks. I find network faults in minutes, keep wireless links running efficiently and build tools that speed up my own work and my team's.
+**Network & Technical Support Specialist · AI Automation.** 6+ years in ISP network support on FWA and FTTH networks. I find network faults in minutes, keep wireless links running efficiently and build tools that speed up my own work and my team's.
 
 **What I do**
 
