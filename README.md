@@ -1,6 +1,6 @@
 ### Hi, I'm Sunil 👋
 
-**Network & Technical Support Specialist · AI Automation.** 7+ years in ISP network support (Tier 1–2) on FWA and FTTH/GPON networks. I find network faults in minutes, keep wireless links running efficiently and build tools that speed up my own work and my team's.
+**Network & Technical Support Specialist · AI Automation.** 7+ years of experience in ISP network support (Tier 1–2) on FWA and FTTH/GPON networks. I find network faults in minutes, keep wireless links running efficiently and build tools that speed up my own work and my team's.
 
 **What I do**
 
